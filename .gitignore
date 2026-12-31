@@ -1,0 +1,32 @@
+# Local credentials and configuration
+.env
+.env.*
+!.env.example
+.npmrc
+.netrc
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets.json
+.gemini/
+.codex/
+
+# Runtime state, logs and copies of installed skill data
+LightOrchestration/
+*.log
+logs/
+*.tmp
+*.answer
+active.json
+latest.json
+state.json
+/orchestration/references/orca.md
+
+# Local dependencies, test output and distribution archives
+node_modules/
+coverage/
+*.zip
+*.7z
+*.tar.gz
